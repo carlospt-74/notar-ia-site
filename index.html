@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notar-IA</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #1e293b;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --accent: #22c55e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  main {
+    max-width: 560px;
+    width: 100%;
+    background: var(--panel);
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  }
+  .badge {
+    display: inline-block;
+    background: rgba(34,197,94,0.15);
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+  }
+  h1 {
+    margin: 0 0 8px;
+    font-size: 32px;
+  }
+  p.tagline {
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 0 0 28px;
+  }
+  ul {
+    padding-left: 20px;
+    margin: 0 0 28px;
+    color: var(--text);
+    line-height: 1.7;
+  }
+  hr {
+    border: none;
+    border-top: 1px solid rgba(148,163,184,0.2);
+    margin: 28px 0;
+  }
+  .contacto {
+    font-size: 15px;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .contacto strong {
+    color: var(--text);
+  }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<main>
+  <span class="badge">Asistente virtual para notarías</span>
+  <h1>Notar-IA</h1>
+  <p class="tagline">
+    Asistente virtual de WhatsApp para notarías públicas. Automatiza la atención
+    a clientes: información de trámites y requisitos, cotizaciones orientativas,
+    agendado de citas, ubicación y horarios, preguntas frecuentes y recepción de
+    documentos — disponible las 24 horas.
+  </p>
+  <ul>
+    <li>Atención automática por WhatsApp, sin intermediarios.</li>
+    <li>Cumplimiento con la LFPDPPP: aviso de privacidad y consentimiento antes de capturar cualquier dato.</li>
+    <li>Solución configurable por notaría (whitelabel).</li>
+  </ul>
+  <hr>
+  <p class="contacto">
+    Desarrollado por <strong>Carlos Pérez</strong><br>
+    Contacto: <a href="mailto:carlos.perezt@gmail.com">carlos.perezt@gmail.com</a>
+  </p>
+</main>
+</body>
+</html>
